@@ -149,7 +149,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const qaResponses = {
         release_intelligence: {
             question: "Tell me about Release Intelligence",
-            answer: "Release Intelligence is a milestone agentic project I designed at Accelya. It acts as an **autonomous deployment gatekeeper**. It analyzes telemetry, test suites, and live logs at various stages of production deployment. The system makes fact-based **go/no-go release decisions** and triggers auto-abort/rollback routines if it detects anomalies, ensuring extreme production safety."
+            answer: "Release Intelligence is an **AI-powered release control tower** I conceived and directed at Accelya. It brings pipeline, quality, security, environment and operational evidence together so teams can make auditable, **human-in-the-loop go/no-go decisions**."
         },
         devops_achievements: {
             question: "What did you build in DevOps?",

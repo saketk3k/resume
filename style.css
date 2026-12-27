@@ -1553,3 +1553,20 @@ html[data-mode="concise"] .achievement-card {
         gap: 6px !important;
     }
 }
+
+/* Small phones: keep the header, including the PDF button, inside the screen */
+@media screen and (max-width: 480px) {
+    .segmented-control {
+        display: none;
+    }
+
+    .header-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .header-actions .btn {
+        padding: 8px 12px;
+        white-space: nowrap;
+    }
+}
