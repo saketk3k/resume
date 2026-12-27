@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         devops_achievements: {
             question: "What did you build in DevOps?",
-            answer: "I consolidated divergent DevOps processes across portfolios into a **'Common Way of Working'** tooling and pipeline process. I built CI/CD infrastructures from scratch, resulting in **50%+ build time reductions** using runner parallelism and intelligent caching. Additionally, I implemented AI-driven on-the-fly pipeline generators, self-service portals, and automated PR reviewers."
+            answer: "I consolidated divergent DevOps processes across portfolios into a **'Common Way of Working'** tooling and pipeline process. I built CI/CD infrastructures from scratch, resulting in **50%+ build time reductions** using runner parallelism and intelligent caching. Additionally, I implemented AI-driven pipeline generators and automated PR reviewers, and I am now leading the build of an internal developer platform."
         },
         replay_testing: {
             question: "Explain Replay testing",

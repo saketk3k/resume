@@ -8,7 +8,7 @@ linkedin.com/in/saket3k  |  github.com/saketk3k  |  saketk3k.github.io/resume
 
 ## EXECUTIVE SUMMARY
 
-Technology executive with 23+ years in software delivery across air travel, banking and real estate. Leads DevOps, platform engineering, AI-native SDLC and release quality at Accelya, turning fragmented tools and practices into governed, self-service platforms. Previously led 250–350+ engineers across six geographies at TCS with multi-million-dollar P&L ownership. Combines executive scope with hands-on fluency in AWS, Kubernetes, Terraform, GitLab and agentic AI.
+Technology executive with 23+ years in software delivery across air travel, banking and real estate. Leads DevOps, platform engineering, AI-native SDLC and release quality at Accelya, turning fragmented tools and practices into one governed way of working. Previously led 250–350+ engineers across six geographies at TCS with multi-million-dollar P&L ownership. Combines executive scope with hands-on fluency in AWS, Kubernetes, Terraform, GitLab and agentic AI.
 
 ## SELECTED IMPACT
 * **Speed:** deployments up to 80% faster than legacy methods; build times down 50%+; release cycles 20% faster.
@@ -27,7 +27,7 @@ Technology executive with 23+ years in software delivery across air travel, bank
 Global software provider to the air travel industry. Accountable for strategy, investment and delivery of SDLC tooling, DevOps, release engineering, developer platforms and AI-led automation across multiple product portfolios.
 * **DevOps modernization:** Led a multi-product roadmap built on standard CI/CD templates, infrastructure as code and GitLab-based deployment, making deployments up to 80% faster. Cut build times by 50%+ through parallel runners, caching and dependency tuning.
 * **Common Way of Working:** Consolidated 10+ separate toolchains and SDLC practices into one governed model with a modern branching strategy, automated stage gates, policy enforcement and paved-road templates.
-* **Internal developer platform:** Shaped a Backstage-based service catalogue with golden-path templates, self-service environments and secrets workflows on AWS, Kubernetes, Terraform, Helm, Crossplane and Argo CD.
+* **Internal developer platform (in progress):** Leading the build of a Backstage-based service catalogue with golden-path templates, self-service environments and secrets workflows on AWS, Kubernetes, Terraform, Helm, Crossplane and Argo CD.
 * **Release Intelligence:** Conceived and directed an AI-powered release control tower that brings pipeline, quality, security, environment and operational evidence into auditable, human-in-the-loop go/no-go decisions.
 * **Replay and mirroring assurance:** Championed traffic mirroring and engine replay to validate complex airline systems against customer-representative workloads, preventing 60+ critical defects from reaching production.
 * **Pre-production stability:** Closed environment gaps and strengthened observability and automated readiness checks, contributing to 40% fewer pre-production incidents and 20% faster release cycles.
@@ -59,7 +59,7 @@ Global software provider to the air travel industry. Accountable for strategy, i
 
 **AI and agents:** LLM orchestration, LangGraph, RAG / context engineering, MCP, AI evaluation, AWS Bedrock, Claude Code, GitHub Copilot, Windsurf
 
-**Cloud and platform:** AWS, GCP, Kubernetes / EKS, Docker, Terraform, Ansible, Helm, Crossplane, Backstage
+**Cloud and platform:** AWS, GCP, Kubernetes / EKS, Docker, Terraform, Ansible, Helm, Crossplane
 
 **CI/CD and delivery:** GitLab CI, GitHub Actions, Jenkins, Argo CD, GitOps, canary deployments, DORA and SPACE metrics
 
